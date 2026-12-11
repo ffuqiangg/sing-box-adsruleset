@@ -1315,6 +1315,8 @@ newduba.cn###jq_youxi
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
 !
+||c8usy2ixx.com^
+||seminar87.com^
 ||specific34.com^
 ||evpp1ve9p.com^
 ||1x15x8gcn.com^
@@ -1324,6 +1326,9 @@ newduba.cn###jq_youxi
 ||610ci4yu5.com^
 ||08heb61d3.com^
 ||usv1go6q0.com^
+||smashing64.com^
+||gkhvwn.com^
+||9e09x6pgkh.com^
 ||7p03iazo3n.com^
 ||28bwhny67o.com^
 ||sticking09.com^
@@ -10199,6 +10204,8 @@ meijutt.*/js/pcjs/
 ||dalao.net/lunbo/lbgj.
 ||dalao.net/ggcj/ads.
 ||qvpublish.com/imp.
+||dell.com^$domain=kmh001.com
+||kmh001.com/images/ad/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
 mousetester.cn##.sb
