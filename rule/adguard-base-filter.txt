@@ -9,6 +9,8 @@
 !
 !
 !
+||app.mirozen.com^$third-party
+||mowell.tech^
 ||unfoldedtrade.com^
 ||aixczpyxgcbiu.space^
 ||sufae.com^
